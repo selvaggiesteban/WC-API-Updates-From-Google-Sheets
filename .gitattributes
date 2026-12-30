@@ -1,0 +1,7 @@
+# Normalize line endings: LF is stored in the repo and checked out as-is.
+* text=auto eol=lf
+
+# Binary files that must never be touched.
+*.png binary
+*.jpg binary
+*.zip binary
